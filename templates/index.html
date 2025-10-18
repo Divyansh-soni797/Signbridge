@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign2Speech</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; }
+    .camera { position: relative; display: inline-block; }
+    #cameraFeed { width: 400px; height: 300px; border: 2px solid #333; }
+    .roi-box {
+      position: absolute;
+      top: 70px; left: 100px;
+      width: 200px; height: 200px;
+      border: 3px solid limegreen;
+      box-shadow: 0 0 10px rgba(0,255,0,0.7);
+      cursor: move;
+    }
+    .buttons { margin-top: 10px; }
+    .gesture-text { font-size: 24px; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SIGNSPEAK</h1>
+    <p class="tagline">"Giving Voice To Hands"</p>
+  </header>
+
+  <div class="container">
+    <div class="left">
+      <div class="camera">
+        <img id="cameraFeed" src="{{ url_for('video_feed') }}" width="400" height="300">
+        <div class="roi-box"></div>
+      </div>
+      <div class="buttons">
+        <button class="btn peach" onclick="startPrediction()">Predict Gesture</button>
+        <button class="btn blue" onclick="resetData()">Reset</button>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="prediction">
+        <h2>Predicted Gesture</h2>
+        <p id="gestureText" class="gesture-text">✋ Waiting...</p>
+      </div>
+      <div class="voice">
+        <h2>Voice Output</h2>
+        <button class="btn peach" onclick="playVoice()">▶ Play</button>
+        <button class="btn blue" onclick="pauseVoice()">⏸ Pause</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

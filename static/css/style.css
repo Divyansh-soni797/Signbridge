@@ -1,0 +1,140 @@
+/* Global Styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #EDE7F6;
+  color: #333;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: #B39DDB;
+  color: white;
+  border-radius: 0;
+  flex-shrink: 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 3px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin-top: 5px;
+  font-family: "Vend Sans", sans-serif;
+  letter-spacing: 2px;
+  font-style: oblique;
+
+}
+
+/* Main Container */
+.container {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  box-sizing: border-box;
+}
+
+/* Left Section */
+.left {
+  flex: 1;
+  margin-right: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.camera video {
+  width: 95%;
+  height: auto;
+  max-height: 65vh;
+  /* camera smaller, balanced */
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin: 0 auto;
+  display: block;
+}
+
+.buttons {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Right Section */
+.right {
+  flex: 1;
+  margin-left: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.prediction,
+.voice {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  flex: 1;
+  margin: 10px 0;
+  /* equal spacing */
+  font-size: 1.2rem;
+
+}
+
+.prediction h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.gesture-text {
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.peach {
+  background-color: #ec8666;
+  /* pastel peach */
+  color: white;
+}
+.red {
+  background-color:#ec8666 ;
+  color: white;
+}
+
+.blue {
+  background-color: #6bccf9;
+  /* pastel blue */
+  color: white;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  /* slow zoom */
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
